@@ -1,0 +1,21 @@
+# Environment
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Data (keep sample outputs but ignore private PDFs)
+data/*.pdf
+data/*.PDF
+
+# OS
+.DS_Store
+Thumbs.db

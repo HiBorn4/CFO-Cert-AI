@@ -1,0 +1,229 @@
+[
+  {
+    "A": {
+      "A1.1": "Limit increase -",
+      "A1.2": "No",
+      "A2": "Yes",
+      "A3": "No",
+      "A4": "NA",
+      "A5": "Yes",
+      "A6": "Yes",
+      "A7": "No"
+    },
+    "B": {
+      "B1.1": "Yes",
+      "B1.2": "No",
+      "B1.3": "No",
+      "B2": "Yes"
+    },
+    "C_SCALAR": {
+      "C1": "NA",
+      "C2.1": "NA",
+      "C2.2": "NA",
+      "C3.1": "Yes",
+      "C3.2": "Yes. Except capex advance",
+      "C4.1": "NA",
+      "C4.2": "APR of F25 pending. Due date is in Dec'25",
+      "C4.3": "Yes",
+      "C4.4": "NA",
+      "C5": "Yes, LSF payment amount submitted to RBI by AD bank. LSF amount confirmation pending from RBI",
+      "C6": "Unreported transactions are pending for RBI approval. LSF amount confirmation awaited from RBI; Deletion of one transaction pending which shall be processed post LSF payment."
+    },
+    "C8": {
+      "Sector/Name of the Entity": [
+        "NA"
+      ],
+      "Product/Services": [
+        "NA"
+      ],
+      "Currency": [
+        "NA"
+      ],
+      "FOB Value": [
+        "NA"
+      ],
+      "Name of the Sanctioned Country": [
+        "NA"
+      ],
+      "Company Name": [
+        "Mahindra MiddleEast Electrical Steel Service Centre FZC"
+      ],
+      "AD Bank Name": [
+        "State Bank of India"
+      ],
+      "UIN": [
+        "BYJAZZ0040260"
+      ],
+      "Equity as per project profile": [
+        "USD 10,870"
+      ],
+      "Equity as per financials": [
+        "USD 495,000"
+      ]
+    },
+    "C9": {
+      "Person resident in India": [
+        "NA"
+      ],
+      "Amount": [
+        "NA"
+      ],
+      "% Stake": [
+        "NA"
+      ],
+      "Foreign Partner(s)": [
+        "NA"
+      ],
+      "Particulars": [
+        "SB (Outstanding for more than 9 months)",
+        "IRM (Outstanding for more than 1 year)",
+        "BoE (Outstanding for more than 6 months)",
+        "ORM (Outstanding for more than 6 months)"
+      ],
+      "Count of cases": [
+        "NIL",
+        "1",
+        "43",
+        "12"
+      ],
+      "Value (Rs cr)": [
+        "NIL",
+        "0.10",
+        "19.27",
+        "20.61"
+      ],
+      "Reason for pendency": [
+        "NIL",
+        "Excess payment received",
+        "Old Cases; Data retrieval in process",
+        "Old Cases; Data retrieval in process"
+      ]
+    },
+    "C7": {
+      "Particulars": [
+        "No.",
+        "A",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "2",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "3",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "4",
+        "",
+        "",
+        "6",
+        "",
+        ""
+      ],
+      "Count of cases": [
+        "",
+        "BORROWINGS",
+        "During any point of time in the quarter, the company has been sanctioned",
+        "working capital limits in excess of Rs 5 crs, in aggregate, from banks or",
+        "financial institutions on the basis of security of current assets and whether",
+        "the quarterly returns or statements (SOD, FFR etc.) filed by the company",
+        "ith such banks or financial institutions are in agreement with the books",
+        "of account of the company.",
+        "Whether there is any delay or default in repayment of loans or other",
+        "borrowings or in the payment of interest thereon to any lender, if yes, the",
+        "period and the amount of default to be reported as per the format below:",
+        "Nature of\nAmount\nWhether\nNo. of",
+        "borrowing\nnot paid\nPrincipal\ndays",
+        "on due\nincluding\ndelay or\nor",
+        "debt\ndate\ninterest\nunpaid",
+        "securities",
+        "lender wise",
+        "details to be",
+        "provided in",
+        "case of",
+        "defaults to",
+        "banks,",
+        "financial",
+        "institutions",
+        "and",
+        "Government.",
+        "Whether term loans were applied for the purpose for which the loans",
+        "were obtained; if not, the amount of loan so diverted and the purpose for",
+        "which it is used - to be reported in the below format:",
+        "Purpose for Purpose\nNature\nAmount",
+        "of the\ndiverted\nwhich\nfor which",
+        "fund\n{Rs.)\namount\namount",
+        "sanctioned\nutilised",
+        "Whether all the terms and conditions (incl financial covenants) within the",
+        "bank facility agreement are complied with; if not, provide details of terms",
+        "and conditions not met as specified in contract\nConfirm if the borrowings are within the approved limits.",
+        "Whether there was instance of reporting by Bank",
+        "Whether any instance of credit rating was threatened to become \u2018Default-",
+        "D\u2019 category during the quarter. Please provide details."
+      ],
+      "Value (Rs cr)": [
+        "",
+        "",
+        "Limit increase \u2014",
+        "No",
+        "",
+        "Yes",
+        "",
+        "",
+        "No",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "NA",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "Yes",
+        "",
+        "Yes",
+        "No",
+        "",
+        ""
+      ]
+    },
+    "Company": "Mahindra Aerospace Ltd"
+  }
+]

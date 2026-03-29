@@ -1,0 +1,20 @@
+# Core AI & Vision
+openai>=1.0.0
+python-dotenv>=1.0.0
+
+# PDF Processing
+PyMuPDF>=1.23.0          # fitz - PDF to image rendering
+img2table>=1.2.0          # OCR-based table extraction
+
+# OCR Engine
+pytesseract>=0.3.10       # Tesseract OCR Python wrapper
+# Note: Install Tesseract binary separately:
+# Ubuntu/Debian: sudo apt-get install tesseract-ocr
+# macOS:         brew install tesseract
+
+# Data Processing & Output
+pandas>=2.0.0
+openpyxl>=3.1.0           # For reading .xlsx reference files
+
+# Utilities
+Pillow>=10.0.0            # Image handling

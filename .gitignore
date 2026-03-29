@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Environment — NEVER commit this
+.env
+*.env
+!.env.example
+
+# Private PDFs — company data stays local
+src/data/*.pdf
+src/data/*.PDF
+
+# OS
+.DS_Store
+Thumbs.db
+.Spotlight-V100
+.Trashes
+
+# Editor
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# Demo files that are large
+assets/demo/*.mp4
+assets/demo/*.mov
+
+# Temp
+*.tmp
+*.log
