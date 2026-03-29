@@ -1,5 +1,5 @@
 """
-CFO Cert AI — Treasury Compliance Certificate Extractor
+CFO Cert AI - Treasury Compliance Certificate Extractor
 ========================================================
 Extracts structured data from scanned CFO Certificate PDFs using:
   • GPT-4o Vision  → Sections A, B, C1–C6, C8, C9
@@ -55,7 +55,7 @@ def to_base64(img_bytes: bytes) -> str:
 
 
 # ──────────────────────────────────────────────
-# C7 — OCR-BASED TABLE EXTRACTION
+# C7 - OCR-BASED TABLE EXTRACTION
 # ──────────────────────────────────────────────
 def extract_c7_using_img2table(pdf_path: str) -> dict:
     """
@@ -87,7 +87,7 @@ You are analyzing a scanned Treasury Compliance Certificate (CFO Certificate).
 
 RULES:
 - Sections A, B, C1–C6 → Yes / No / NA / short explanation
-- Section C7 is handled separately — DO NOT extract C7
+- Section C7 is handled separately - DO NOT extract C7
 - C8 and C9 are disclosure tables → extract as dict-of-lists
 
 RETURN STRICT JSON ONLY (no markdown, no prose):
@@ -154,7 +154,7 @@ def extract_from_images(images: list[dict]) -> dict:
         try:
             merge_cumulative(cumulative, json.loads(content))
         except Exception:
-            print(f"  ⚠️  Page {page['page']}: JSON parse failed — skipping")
+            print(f"  ⚠️  Page {page['page']}: JSON parse failed - skipping")
 
     return cumulative
 

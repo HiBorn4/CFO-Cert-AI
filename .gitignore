@@ -10,12 +10,12 @@ dist/
 venv/
 env/
 
-# Environment — NEVER commit this
+# Environment - NEVER commit this
 .env
 *.env
 !.env.example
 
-# Private PDFs — company data stays local
+# Private PDFs - company data stays local
 src/data/*.pdf
 src/data/*.PDF
 

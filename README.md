@@ -1,7 +1,7 @@
 # 📋 CFO Cert AI
 ### Intelligent Treasury Compliance Certificate Extractor
 
-> **Transform scanned CFO Certificates into structured, audit-ready data — automatically.**  
+> **Transform scanned CFO Certificates into structured, audit-ready data - automatically.**  
 > Dual-engine extraction: GPT-4o Vision + Tesseract OCR, zero manual transcription.
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white)](https://python.org)
@@ -13,7 +13,7 @@
 
 ## 🎯 What This Does
 
-CFO Cert AI extracts every compliance field from a scanned **CFO / Treasury Compliance Certificate** (common in Indian corporate treasury reporting under FEMA, RBI, and bank compliance frameworks) and outputs clean, machine-readable CSVs and JSON — ready for dashboards, audits, or downstream analytics.
+CFO Cert AI extracts every compliance field from a scanned **CFO / Treasury Compliance Certificate** (common in Indian corporate treasury reporting under FEMA, RBI, and bank compliance frameworks) and outputs clean, machine-readable CSVs and JSON - ready for dashboards, audits, or downstream analytics.
 
 **No more manual copy-pasting. No more Excel gymnastics. Just drop in a PDF and get structured data.**
 
@@ -30,7 +30,7 @@ The pipeline uses two complementary extraction strategies:
 | **Vision** | Sections A, B, C1–C6, C8, C9 (free-text / Yes-No fields) | GPT-4o Vision via Azure OpenAI |
 | **OCR** | Section C7 (structured borrowings table) | Tesseract + img2table |
 
-GPT-4o Vision handles the nuanced, semi-structured parts of the certificate where answers are narrative or conditional. Tesseract handles the tabular C7 section deterministically — no token cost, no hallucination risk.
+GPT-4o Vision handles the nuanced, semi-structured parts of the certificate where answers are narrative or conditional. Tesseract handles the tabular C7 section deterministically - no token cost, no hallucination risk.
 
 ---
 
@@ -40,13 +40,13 @@ For each PDF processed, the pipeline generates:
 
 | File | Contents |
 |------|----------|
-| `output.json` | Full raw extraction — all sections, all companies |
-| `summary.csv` | One row per company — Sections A, B, C scalar fields |
+| `output.json` | Full raw extraction - all sections, all companies |
+| `summary.csv` | One row per company - Sections A, B, C scalar fields |
 | `c7_table.csv` | Borrowings table (Particulars / Count / Value in Rs Cr) |
 | `c8_table.csv` | ODI disclosures (overseas direct investments) |
 | `c9_table.csv` | FEMA outstanding transactions |
 
-### Sample Output — `summary.csv`
+### Sample Output - `summary.csv`
 
 ```
 Company,A1.1,A1.2,A2,A3,...,C5,C6
@@ -96,7 +96,7 @@ Edit `main.py` to add your input files:
 input_pdfs = [
     {"company": "Company A", "path": "data/company_a.pdf"},
     {"company": "Company B", "path": "data/company_b.pdf"},
-    # Add as many as needed — batch processing supported
+    # Add as many as needed - batch processing supported
 ]
 ```
 
@@ -132,7 +132,7 @@ python main.py
 cfocert-ai/
 │
 ├── src/
-│   ├── main.py              # Core pipeline — all extraction logic
+│   ├── main.py              # Core pipeline - all extraction logic
 │   ├── requirements.txt     # Python dependencies
 │   ├── .env.example         # Environment template
 │   ├── data/                # Place input PDFs here (gitignored)
@@ -164,14 +164,14 @@ cfocert-ai/
 
 CFO Certificates are not homogeneous documents:
 
-- **Sections A, B, C1–C6** contain free-text answers, conditional explanations, and checked boxes — ideally suited for a language model that can interpret context.
-- **Section C7** is a structured table (borrowings details) where layout and cell boundaries matter more than language — Tesseract's deterministic approach is more reliable and cheaper here.
+- **Sections A, B, C1–C6** contain free-text answers, conditional explanations, and checked boxes - ideally suited for a language model that can interpret context.
+- **Section C7** is a structured table (borrowings details) where layout and cell boundaries matter more than language - Tesseract's deterministic approach is more reliable and cheaper here.
 
 This hybrid design eliminates the two most common failure modes: LLMs hallucinating tabular data, and OCR misreading natural-language explanations.
 
 ### Page-by-Page Accumulation
 
-The extraction is stateful — each PDF page sends its already-extracted data alongside the new page image. This allows GPT-4o to avoid re-extracting fields already captured and to cross-reference context across pages.
+The extraction is stateful - each PDF page sends its already-extracted data alongside the new page image. This allows GPT-4o to avoid re-extracting fields already captured and to cross-reference context across pages.
 
 ```python
 # Each page call includes what's already been extracted
@@ -201,7 +201,7 @@ prompt = EXTRACTION_PROMPT.format(
 | 2 | `summary.csv` opened in Excel/Google Sheets | Show all company columns and compliance fields |
 | 3 | `c7_table.csv` with borrowings data | Clean tabular output showing the OCR result |
 | 4 | `output.json` in VS Code or a JSON viewer | Show the nested structure of sections A/B/C |
-| 5 | Side-by-side: PDF page vs extracted JSON | The "wow" shot — shows what the AI parsed |
+| 5 | Side-by-side: PDF page vs extracted JSON | The "wow" shot - shows what the AI parsed |
 
 **Place screenshots in:** `assets/screenshots/`
 
@@ -218,10 +218,10 @@ assets/screenshots/
 
 Record a 60–90 second demo:
 
-1. **Show the input PDF** (a scanned CFO Certificate) — 10 sec
-2. **Run `python main.py`** — let it run in real time — 30 sec
-3. **Open `summary.csv`** — scroll through the extracted fields — 15 sec
-4. **Open `output.json`** — expand one company's section — 15 sec
+1. **Show the input PDF** (a scanned CFO Certificate) - 10 sec
+2. **Run `python main.py`** - let it run in real time - 30 sec
+3. **Open `summary.csv`** - scroll through the extracted fields - 15 sec
+4. **Open `output.json`** - expand one company's section - 15 sec
 
 **Suggested tools:** OBS Studio (free), Loom, or macOS Screen Recording  
 **Place demo in:** `assets/demo/demo.mp4`
@@ -230,7 +230,7 @@ Record a 60–90 second demo:
 
 ## 🌐 Deployment Notes
 
-This is a **batch processing CLI tool** — it is best run locally or on a scheduled cloud job.
+This is a **batch processing CLI tool** - it is best run locally or on a scheduled cloud job.
 
 **Recommended free deployment options:**
 
@@ -273,13 +273,13 @@ This is a **batch processing CLI tool** — it is best run locally or on a sched
 
 ## 💡 Acknowledgements
 
-Built to solve a real problem in Indian corporate treasury operations — quarterly CFO Certificates are mandatory compliance documents submitted to banks under RBI/FEMA frameworks, yet extraction remains largely manual across the industry.
+Built to solve a real problem in Indian corporate treasury operations - quarterly CFO Certificates are mandatory compliance documents submitted to banks under RBI/FEMA frameworks, yet extraction remains largely manual across the industry.
 
 ---
 
 ## 📄 License
 
-MIT License — see [LICENSE](LICENSE) for details.
+MIT License - see [LICENSE](LICENSE) for details.
 
 ---
 

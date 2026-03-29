@@ -17,7 +17,7 @@ A step-by-step guide to capturing the best visuals for your portfolio.
 
 ## Screenshots to Capture
 
-### 01 — Terminal Run
+### 01 - Terminal Run
 **File:** `assets/screenshots/01_terminal_run.png`
 
 Steps:
@@ -33,7 +33,7 @@ Steps:
 
 ---
 
-### 02 — Summary CSV
+### 02 - Summary CSV
 **File:** `assets/screenshots/02_summary_csv.png`
 
 Steps:
@@ -48,7 +48,7 @@ Steps:
 
 ---
 
-### 03 — C7 Borrowings Table
+### 03 - C7 Borrowings Table
 **File:** `assets/screenshots/03_c7_table.png`
 
 Steps:
@@ -58,7 +58,7 @@ Steps:
 
 ---
 
-### 04 — output.json
+### 04 - output.json
 **File:** `assets/screenshots/04_output_json.png`
 
 Steps:
@@ -69,12 +69,12 @@ Steps:
 5. Capture showing the nested A/B/C_SCALAR/C7/C8/C9 structure
 
 **Tips:**
-- Use the VS Code Dracula or One Dark Pro theme — makes JSON pop
+- Use the VS Code Dracula or One Dark Pro theme - makes JSON pop
 - Show the outline panel on the left for extra context
 
 ---
 
-### 05 — Side-by-Side: PDF vs JSON (The "Wow" Shot)
+### 05 - Side-by-Side: PDF vs JSON (The "Wow" Shot)
 **File:** `assets/screenshots/05_pdf_vs_json.png`
 
 Steps:
@@ -83,11 +83,11 @@ Steps:
 3. Navigate both to show the same section (e.g., Section A)
 4. Screenshot the full screen
 
-**This is your hero image** — shows the before (scanned PDF) and after (structured JSON) in one frame.
+**This is your hero image** - shows the before (scanned PDF) and after (structured JSON) in one frame.
 
 ---
 
-## Screen Recording — 90-Second Demo
+## Screen Recording - 90-Second Demo
 
 **File:** `assets/demo/demo.mp4`
 
@@ -98,16 +98,16 @@ Steps:
 | 0–10s | Open and scroll through the CFO Certificate PDF | Show it's a real scanned document |
 | 10–15s | Narrate: "This is what finance teams manually transcribe every quarter" | Optional voiceover |
 | 15–20s | Open terminal, navigate to `src/` | |
-| 20–50s | Run `python main.py` — let it run live | Don't fast-forward — show real AI processing time |
+| 20–50s | Run `python main.py` - let it run live | Don't fast-forward - show real AI processing time |
 | 50–60s | Open `summary.csv` in Excel | Scroll right to show all the extracted fields |
 | 60–75s | Open `output.json` in VS Code | Expand sections to show structure |
-| 75–90s | Return to terminal — zoom in on token usage | "28,000 tokens — about $0.12 per certificate" |
+| 75–90s | Return to terminal - zoom in on token usage | "28,000 tokens - about $0.12 per certificate" |
 
 ### Recording Tips
 
 1. **Resolution:** Record at 1920×1080 minimum
-2. **No cursor hiding** — viewers should see what you're clicking
-3. **Slow down** — don't rush; let viewers read the output
+2. **No cursor hiding** - viewers should see what you're clicking
+3. **Slow down** - don't rush; let viewers read the output
 4. **Add a simple intro title card** (even a plain text slide) before the demo
 5. **Compress the final video** to under 50MB for GitHub compatibility
 

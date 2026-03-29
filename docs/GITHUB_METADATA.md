@@ -2,13 +2,13 @@
 
 ## Repository Name (choose one)
 
-**Option A — Clean and professional:**
+**Option A - Clean and professional:**
 `cfocert-ai`
 
-**Option B — Descriptive:**
+**Option B - Descriptive:**
 `treasury-compliance-extractor`
 
-**Option C — Bold portfolio name:**
+**Option C - Bold portfolio name:**
 `cfo-cert-parser`
 
 ---
@@ -53,7 +53,7 @@ This project shows: **AI integration · PDF/document processing · enterprise fi
 ## First Commit Message Suggestion
 
 ```
-feat: initial release — GPT-4o Vision + Tesseract hybrid extraction pipeline
+feat: initial release - GPT-4o Vision + Tesseract hybrid extraction pipeline
 
 - Extracts Sections A, B, C1-C9 from scanned CFO Certificates
 - Dual-engine: GPT-4o Vision for free-text, Tesseract OCR for C7 table

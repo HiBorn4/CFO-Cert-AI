@@ -9,7 +9,7 @@
   <rect width="680" height="560" fill="#F8F7F4" rx="12"/>
 
   <!-- ─── Title ─── -->
-  <text x="340" y="36" text-anchor="middle" font-size="15" font-weight="600" fill="#2C2C2A">CFO Cert AI — System Architecture</text>
+  <text x="340" y="36" text-anchor="middle" font-size="15" font-weight="600" fill="#2C2C2A">CFO Cert AI - System Architecture</text>
   <text x="340" y="54" text-anchor="middle" font-size="11" fill="#888780">AI-powered treasury compliance document extraction pipeline</text>
 
   <!-- ─── INPUT LAYER ─── -->
@@ -129,6 +129,6 @@
   <path d="M340 364 L340 380 L545 380 L545 400" fill="none" stroke="#888780" stroke-width="1" marker-end="url(#arrow)"/>
 
   <!-- ─── FOOTER ─── -->
-  <text x="340" y="490" text-anchor="middle" font-size="10" fill="#B4B2A9">Multi-company batch processing — add entries to input_pdfs list in main.py</text>
+  <text x="340" y="490" text-anchor="middle" font-size="10" fill="#B4B2A9">Multi-company batch processing - add entries to input_pdfs list in main.py</text>
   <text x="340" y="506" text-anchor="middle" font-size="10" fill="#B4B2A9">Dashed line = deterministic OCR path (no AI token cost)</text>
 </svg>
